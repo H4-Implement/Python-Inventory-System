@@ -1,5 +1,4 @@
 # MAIN FILE (inventorySystem.py)
-# Import necessary modules
 import tkinter as tk
 from tkinter import ttk, messagebox
 from tkinter import *
@@ -59,17 +58,12 @@ def signin():
     e2_label.place(x=40,y=128)
     Frame(f1,width=198,height=1,bg='black').place(x=115,y=157)
     
-    3
-    
-    
-    #-------------------------------------------------
-    # Sign-in command
     def signin_cmd():
         # Hardcoded username and password
         username = "admin"
         password = "admin123"
         if e1.get() == username and e2.get() == password:
-            # Show success message and proceed to inventory application
+            # This show success message and proceed to inventory application
             messagebox.showinfo(title="Login Success", message="You successfully logged in.")
             w.destroy()
             inventory_app = tk.Tk()

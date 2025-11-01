@@ -1,0 +1,3 @@
+Hardcoded Users:
+username = "admin"
+password = "admin123"
